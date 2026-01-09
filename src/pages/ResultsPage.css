@@ -1,0 +1,35 @@
+.loading-state {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.25rem;
+    color: var(--text-muted);
+}
+
+.results-grid {
+    display: list-item;
+    /* Stack for now */
+    gap: var(--spacing-lg);
+}
+
+.journey-card-mock {
+    background: white;
+    border: 1px solid var(--border);
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.segments-preview {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+.segment-badge {
+    background: var(--background);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    border: 1px solid var(--border);
+}

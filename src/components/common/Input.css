@@ -1,0 +1,40 @@
+.input-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* removed gap to allow custom label placement if needed */
+}
+
+
+.input-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-main);
+    margin-bottom: var(--spacing-xs);
+}
+
+.input-field {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(30, 58, 138, 0.1);
+    /* Primary color with opacity */
+}
+
+.input-field.input-error {
+    border-color: var(--secondary);
+}
+
+.input-error-text {
+    font-size: 0.75rem;
+    color: var(--secondary);
+}

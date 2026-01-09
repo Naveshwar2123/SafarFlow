@@ -1,0 +1,61 @@
+.fare-breakdown-container {
+    padding: var(--spacing-md);
+    background: white;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.fare-bar {
+    display: flex;
+    height: 24px;
+    width: 100%;
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    margin-bottom: var(--spacing-md);
+    background: #f1f5f9;
+}
+
+.fare-bar-segment {
+    height: 100%;
+    transition: width 1s ease-out;
+}
+
+.fare-legend {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-md);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+}
+
+.legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.legend-value {
+    font-weight: 600;
+    color: var(--text-main);
+    margin-left: 4px;
+}
+
+.total-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px dashed var(--border);
+    padding-top: var(--spacing-sm);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.total-amount {
+    color: var(--primary);
+    font-size: 1.25rem;
+}

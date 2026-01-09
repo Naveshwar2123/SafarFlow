@@ -1,0 +1,76 @@
+.hotel-details-page {
+    /* Ensure content is well confined */
+    max-width: 1200px !important;
+    padding-bottom: 4rem;
+}
+
+.hotel-hero {
+    overflow: hidden !important;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: white;
+    /* Fallback */
+}
+
+/* Gradient Text Effect */
+.text-gradient {
+    background: linear-gradient(135deg, var(--text-heading) 0%, var(--primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Amenities */
+.amenity-pill {
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius-lg);
+    transition: all 0.2s;
+    user-select: none;
+}
+
+.amenity-pill:hover {
+    background: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Room Cards */
+.room-card {
+    padding: 0 !important;
+    /* Reset glass panel padding */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+}
+
+.room-card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary);
+    z-index: 10;
+}
+
+.shadow-text {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.room-image-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Fix for black dots / list style */
+.room-features-list {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin: 0 !important;
+}
+
+.room-features-list li {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Pattern background for hero placeholder */
+.pattern-grid {
+    background-image: radial-gradient(rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+}

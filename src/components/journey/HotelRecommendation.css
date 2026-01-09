@@ -1,0 +1,53 @@
+.hotel-section {
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px dashed var(--border);
+}
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: 24px;
+    /* Fix overlap */
+    clear: both;
+}
+
+.hotel-card {
+    padding: 0 !important;
+    /* Reset glass panel padding */
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.hotel-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.hotel-image-placeholder {
+    height: 160px;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+    position: relative;
+}
+
+.hotel-info {
+    padding: var(--spacing-md);
+}
+
+.hotel-book-btn {
+    padding: 8px 0;
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.hotel-book-btn:hover {
+    background: var(--primary);
+    color: white;
+}

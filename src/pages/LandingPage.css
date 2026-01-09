@@ -1,0 +1,223 @@
+/* Hero Section */
+.hero-section {
+    padding: var(--spacing-2xl) 0;
+    min-height: 85vh;
+    /* Taller hero */
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg-glow {
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 50%;
+    height: 80%;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.2) 0%, rgba(255, 255, 255, 0) 70%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xl);
+    z-index: 10;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 900px;
+}
+
+.hero-title {
+    font-size: 4rem;
+    /* Larger Title */
+    line-height: 1.1;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-main);
+}
+
+.text-gradient {
+    background: var(--gradient-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Search Card Overhaul */
+.search-card {
+    width: 100%;
+    max-width: 1000px;
+    margin-top: var(--spacing-lg);
+    padding: var(--spacing-xl) !important;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.search-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr 1fr 1fr;
+    /* Optimized grid */
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    align-items: end;
+}
+
+.search-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.search-btn {
+    width: 100%;
+    max-width: 350px;
+    border-radius: var(--radius-full);
+    /* Pill button */
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    box-shadow: var(--shadow-color-primary);
+}
+
+.pulse-on-hover:hover {
+    animation: pulse-soft 1s infinite;
+}
+
+/* Sections General */
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-main);
+}
+
+.section-desc {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* Grid Layouts */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+/* Feature Cards */
+.feature-card {
+    padding: var(--spacing-lg);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.icon-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: rgba(37, 99, 235, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Bento Style */
+.bento-card {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.bento-icon {
+    color: var(--accent);
+    background: #ecfdf5;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* Stats/Routes */
+.bg-dark {
+    background: var(--primary-dark);
+    color: white;
+}
+
+.routes-scroll {
+    display: flex;
+    gap: var(--spacing-md);
+    overflow-x: auto;
+    padding-bottom: var(--spacing-md);
+}
+
+.route-pill {
+    padding: var(--spacing-md) var(--spacing-lg);
+    white-space: nowrap;
+    font-weight: 600;
+    color: var(--text-main);
+    /* Reset text color for glass panel */
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* Testimonials */
+.quote-card {
+    padding: var(--spacing-lg);
+}
+
+.avatar-circle {
+    width: 40px;
+    height: 40px;
+    background: var(--gradient-primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* CTA */
+.cta-section {
+    background: linear-gradient(180deg, transparent 0%, rgba(37, 99, 235, 0.05) 100%);
+    border-top: 1px solid var(--border);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .search-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .search-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-card {
+        padding: var(--spacing-md) !important;
+    }
+}
